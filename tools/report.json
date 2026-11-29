@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-11-28T16:59:33+01:00",
+ "eseguito_il": "2026-11-29T21:48:33+01:00",
  "giorni_avanzo": 365,
- "locali_aggiornati": 16,
+ "locali_aggiornati": 14,
  "locali_totali": 24,
- "eventi_totali": 142,
- "eventi_passati_eliminati": 10,
+ "eventi_totali": 141,
+ "eventi_passati_eliminati": 11,
  "doppioni_fusi": 1,
  "dettaglio": [
   {
@@ -12,24 +12,24 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 6,
-   "rimossi_vecchi": 4
+   "estratti": 9,
+   "rimossi_vecchi": 5
   },
   {
    "id": 2,
    "nome": "Auditorium Parco della Musica",
    "fonte": "html_apm",
    "stato": "ok",
-   "estratti": 15,
-   "rimossi_vecchi": 13
+   "estratti": 19,
+   "rimossi_vecchi": 12
   },
   {
    "id": 3,
    "nome": "Casa del Jazz",
    "fonte": "html_cdj",
    "stato": "ok",
-   "estratti": 30,
-   "rimossi_vecchi": 30
+   "estratti": 29,
+   "rimossi_vecchi": 29
   },
   {
    "id": 4,
@@ -58,7 +58,7 @@
    "nome": "Vinile",
    "fonte": "html_vinile",
    "stato": "ok",
-   "estratti": 4,
+   "estratti": 3,
    "rimossi_vecchi": 3
   },
   {
@@ -73,16 +73,15 @@
    "nome": "CrossRoads Live Club",
    "fonte": "ical",
    "stato": "ok",
-   "estratti": 13,
-   "rimossi_vecchi": 13
+   "estratti": 12,
+   "rimossi_vecchi": 12
   },
   {
    "id": 10,
    "nome": "Geronimo's Live Music Club",
-   "fonte": "html_testo",
-   "stato": "ok",
-   "estratti": 1,
-   "rimossi_vecchi": 0
+   "fonte": null,
+   "stato": "sito non raggiungibile (rete non raggiungibile)",
+   "estratti": 0
   },
   {
    "id": 11,
@@ -95,10 +94,9 @@
   {
    "id": 12,
    "nome": "Alcazar Live",
-   "fonte": "html_zero",
-   "stato": "ok",
-   "estratti": 1,
-   "rimossi_vecchi": 2
+   "fonte": null,
+   "stato": "fonte non disponibile (html_zero: 0 eventi; ical: 0 eventi; wp_json: 0 eventi; jsonld: 0 eventi; html_testo: 0 eventi)",
+   "estratti": 0
   },
   {
    "id": 13,
@@ -134,7 +132,7 @@
    "nome": "Monk Club",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 9,
+   "estratti": 8,
    "rimossi_vecchi": 9
   },
   {
@@ -142,8 +140,8 @@
    "nome": "Fanfulla 5/a",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 29,
-   "rimossi_vecchi": 25
+   "estratti": 28,
+   "rimossi_vecchi": 28
   },
   {
    "id": 19,
@@ -157,8 +155,8 @@
    "nome": "Traffic Live",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 2,
-   "rimossi_vecchi": 2
+   "estratti": 1,
+   "rimossi_vecchi": 1
   },
   {
    "id": 21,
@@ -188,7 +186,7 @@
    "nome": "Trenta Formiche",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 19,
+   "estratti": 18,
    "rimossi_vecchi": 18
   }
  ]
