@@ -27,8 +27,6 @@
   .head-btn--full { background: var(--red); color: #fff; }
   .head-btn--full:hover { background: #8a2823; border-color: #8a2823; }
   .head-btn.current { background: var(--red-light); border-color: var(--red); color: var(--red); }
-  /* i3 v21: pulsante Mappa temporaneamente disattivato */
-  .head-btn--off, .head-btn--off:hover { background: #f7f6f5; color: #b9b0ae; border-color: #d8d4d2; cursor: not-allowed; }
   h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 6px; }
   h1 span { color: var(--red); }
   .subtitle { color: var(--muted); font-size: 14px; }
@@ -94,7 +92,7 @@
       <nav class="head-nav" aria-label="Altre sezioni del sito">
         <a class="head-btn" href="index.html">Eventi</a>
         <a class="head-btn" href="locali.html">Locali</a>
-        <a class="head-btn head-btn--off" aria-disabled="true" title="La mappa non è disponibile al momento">Mappa</a>
+        <a class="head-btn current" href="mappa.html">Mappa</a>
         <a class="head-btn head-btn--full" href="aggiungi-locale.html">Aggiungi locale</a>
       </nav>
     </div>
@@ -122,11 +120,11 @@
       <div class="mappa-list" id="mappa-list"></div>
     </div>
   </div>
-  <div class="mappa-note" id="mappa-note">Cartografia © OpenStreetMap contributors · le posizioni sono indicative, dai dati geocodificati dei locali.</div>
+  <div class="mappa-note" id="mappa-note">Cartografia © Esri · © OpenStreetMap contributors · le posizioni sono indicative, dai dati geocodificati dei locali.</div>
 
   <footer>
     Dati estratti automaticamente dai siti ufficiali dei locali e da fonti pubbliche (zero.eu, Songkick, RomaToday).<br>
-    <span style="opacity:0.6">© 2026 SuonaRoma — AgoraSonora - ideazione Nycheia</span>
+    <span style="opacity:0.6">© 2026 SuonaRoma — AgoraSonora - ideazione <a href="https://limey.io/nycheia" target="_blank" rel="noopener" title="Nycheia — limey.io">Nycheia</a></span>
   </footer>
 </div>
 <noscript>Attiva JavaScript per vedere la mappa dei locali.</noscript>
@@ -136,12 +134,19 @@
 <script src="data/meta.js"></script>
 <script>
 'use strict';
-/* SuonaRoma Live v21 · pagina Mappa — Leaflet locale (recuperato dal progetto originario v13),
-   marker personalizzati. Fonti tile senza chiave API, con ripiego automatico in caso di errori:
-   OpenStreetMap Deutschland (FOSSGIS) → OpenStreetMap Francia → Esri World Street Map.
-   Motivo: i server volontari di tile.openstreetmap.org bloccano con errore 403 le pagine
-   web su hosting esterno (politica d'uso OSM) e il blocco restituisce un'immagine, quindi
-   il fallback automatico non scattava; CARTO invece ora esige una chiave API. */
+/* SuonaRoma Live v23 · pagina Mappa — Leaflet locale (recuperato dal progetto originario v13),
+   marker personalizzati. Fonti tile senza chiave API, con ripiego automatico in caso di errori.
+   v22 — ripristinato l'ordine del progetto originario v13: Esri World Street Map come
+   fornitore PRINCIPALE (CDN commerciale, non blocca i siti su hosting esterno), poi le
+   fonti volontarie OpenStreetMap come riserve. Motivo: i server volontari OSM
+   (tile.openstreetmap.org e anche i mirror tile.openstreetmap.de / .fr) bloccano
+   dinamicamente le pagine su hosting esterno e restituiscono un'immagine di blocco con
+   HTTP 200, quindi il ripiego sui tileerror non scattava; CARTO ora esige una chiave API.
+   Tornata anche la VERIFICA PREVENTIVA dello zip v13 ("probe", novità v5): prima di
+   collegare un fornitore si scarica una tile di prova e si controlla che sia una
+   cartina vera — test pixel su una tile oceanica: se non è blu è una pagina di blocco.
+   v23 — il link "Indicazioni" della lista ora porta a OpenStreetMap
+   (openstreetmap.org/directions, con le coordinate del locale come destinazione). */
 
 function esc(s) {
   return String(s == null ? '' : s)
@@ -159,33 +164,103 @@ const LOCALI = (window.LOCALI_DATA || []).slice().sort((a, b) => a.nome.localeCo
 const eventiPerVenue = {};
 (window.EVENTI_DATA || []).forEach(e => { eventiPerVenue[String(e.venueId)] = (eventiPerVenue[String(e.venueId)] || 0) + 1; });
 
-/* fornitori di tile senza chiave API, in ordine di ripiego — v20:
-   le tile di tile.openstreetmap.org sono bloccate (403) per i siti su hosting esterno
-   e CARTO basemaps ora richiede una chiave API, quindi non si usano più */
+/* fornitori di tile senza chiave API — v22: ordine ripristinato dallo zip originario v13.
+   Esri per primo (CDN commerciale, tollerante con i siti esterni), fonti volontarie
+   OpenStreetMap solo come riserve. Nessuna chiave API. */
 const TILE_PROVIDERS = [
+  { url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}.png',
+    attr: 'Tiles © <a href="https://www.esri.com">Esri</a> — Esri, Maxar, Earthstar Geographics' },
   { url: 'https://tile.openstreetmap.de/{z}/{x}/{y}.png',
     attr: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · tile FOSSGIS' },
   { url: 'https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png',
     attr: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · tile openstreetmap.fr',
-    sub: 'abc' },
-  { url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}.png',
-    attr: 'Tiles © <a href="https://www.esri.com">Esri</a>' }
+    sub: 'abc' }
 ];
-let providerIdx = 0, tileErrCount = 0, tileLayer = null;
+let providerIdx = 0, tileErrCount = 0, tileLayer = null, switchingTiles = false;
 
-function attachTileLayer(map) {
+function tileUrl(p, z, x, y) {
+  return p.url.replace('{s}', 'a').replace('{z}', z).replace('{x}', x).replace('{y}', y);
+}
+
+/* VERIFICA PREVENTIVA (recuperata dal progetto originario v13, "probe" v5).
+   Alcuni server, invece della cartina, restituiscono un'immagine di blocco con HTTP 200
+   (il 403 di OpenStreetMap): per Leaflet sono tile "buone" e nessun tileerror scatta.
+   La verifica è a due livelli:
+     1) IMMAGINE: carica una tile di prova su Roma (zoom 12) come <img>:
+        se non si carica (rete assente, blocco 403) il fornitore è scartato;
+     2) PIXEL: disegna su canvas una tile oceanica (Atlantico, zoom 3): se è davvero
+        una cartina è blu; se è una pagina di blocco è quasi tutta bianca → scartato.
+        Se il canvas non è leggibile (CORS assente) si accetta il fornitore: la tile
+        di prova al punto 1 ha già dimostrato che il server risponde. */
+function imageLoads(url, timeout) {
+  return new Promise(resolve => {
+    const img = new Image();
+    const to = setTimeout(() => resolve(false), timeout);
+    img.onload = () => { clearTimeout(to); resolve(true); };
+    img.onerror = () => { clearTimeout(to); resolve(false); };
+    img.src = url;
+  });
+}
+
+function oceanProbe(p) {
+  return new Promise(resolve => {
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    const to = setTimeout(() => resolve(true), 6000);   /* lenta ma viva: non scartare */
+    img.onload = () => {
+      clearTimeout(to);
+      try {
+        const c = document.createElement('canvas');
+        c.width = img.naturalWidth; c.height = img.naturalHeight;
+        const ctx = c.getContext('2d');
+        ctx.drawImage(img, 0, 0);
+        const d = ctx.getImageData(0, 0, c.width, c.height).data;
+        let blue = 0, total = d.length / 4;
+        for (let i = 0; i < d.length; i += 4) {
+          const r = d[i], g = d[i + 1], b = d[i + 2];
+          if (b > 120 && b > r + 15 && b >= g) blue++;
+        }
+        resolve(blue / total > 0.5);                    /* tile oceanica davvero blu */
+      } catch (e) {
+        resolve(true);                                  /* canvas off-limits: accetta */
+      }
+    };
+    img.onerror = () => { clearTimeout(to); resolve(true); };  /* niente CORS: accetta */
+    img.src = tileUrl(p, 3, 3, 4);                      /* Oceano Atlantico, zoom 3 */
+  });
+}
+
+async function probeProvider(p) {
+  const ok = await imageLoads(tileUrl(p, 12, 2190, 1521), 5000);  /* tile Roma z12 */
+  if (!ok) return false;
+  return oceanProbe(p);
+}
+
+async function attachTileLayer(map, startFrom = providerIdx) {
+  if (switchingTiles) return;
+  switchingTiles = true;
+  /* trova il primo fornitore che risponde con una cartina vera;
+     se nessuno risponde resta quello di partenza (i tileerror gestiscono il resto) */
+  let chosen = -1;
+  for (let i = startFrom; i < TILE_PROVIDERS.length; i++) {
+    if (await probeProvider(TILE_PROVIDERS[i])) { chosen = i; break; }
+  }
+  if (chosen === -1) chosen = startFrom;
+  providerIdx = chosen;
   const p = TILE_PROVIDERS[providerIdx];
+  tileErrCount = 0;
   if (tileLayer) map.removeLayer(tileLayer);
   tileLayer = L.tileLayer(p.url, { attribution: p.attr, maxZoom: 19, subdomains: p.sub || 'abc' }).addTo(map);
   tileLayer.on('tileerror', () => {
     tileErrCount++;
     if (tileErrCount >= 6 && providerIdx < TILE_PROVIDERS.length - 1) {
-      providerIdx++; tileErrCount = 0; attachTileLayer(map);
+      providerIdx++; attachTileLayer(map, providerIdx);
     } else if (tileErrCount >= 6) {
       document.getElementById('mappa-note').classList.add('offline');
       document.getElementById('mappa-note').textContent = 'Cartografia non raggiungibile: controlla la connessione. I segnaposto e la lista funzionano comunque.';
     }
   });
+  switchingTiles = false;
 }
 
 const map = L.map('leaflet-map', { zoomControl: true }).setView([41.9028, 12.4964], 11);
@@ -233,7 +308,7 @@ listEl.innerHTML = LOCALI.map(v => {
     (n ? '' : '<div class="mvi-na">dati non disponibili</div>') +
     '<div class="mvi-actions">' +
       (v.telefono ? '<a href="tel:' + esc(String(v.telefono).replace(/\s/g, '')) + '">Chiama</a>' : '') +
-      (v.lat && v.lng ? '<a href="https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent((v.indirizzo || '') + ', Roma') + '" target="_blank" rel="noopener">Indicazioni</a>' : '') +
+      (v.lat && v.lng ? '<a href="https://www.openstreetmap.org/directions?to=' + encodeURIComponent(v.lat + ',' + v.lng) + '" target="_blank" rel="noopener" title="Indicazioni stradali su OpenStreetMap">Indicazioni</a>' : '') +
     '</div>' +
     '</div>';
 }).join('');

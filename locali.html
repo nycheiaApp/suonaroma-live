@@ -26,8 +26,6 @@
   .head-btn--full { background: var(--red); color: #fff; }
   .head-btn--full:hover { background: #8a2823; border-color: #8a2823; }
   .head-btn.current { background: var(--red-light); border-color: var(--red); color: var(--red); }
-  /* i3 v21: pulsante Mappa temporaneamente disattivato */
-  .head-btn--off, .head-btn--off:hover { background: #f7f6f5; color: #b9b0ae; border-color: #d8d4d2; cursor: not-allowed; }
   h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 6px; }
   h1 span { color: var(--red); }
   .subtitle { color: var(--muted); font-size: 14px; }
@@ -90,7 +88,7 @@
       <nav class="head-nav" aria-label="Altre sezioni del sito">
         <a class="head-btn" href="index.html">Eventi</a>
         <a class="head-btn current" href="locali.html">Locali</a>
-        <a class="head-btn head-btn--off" aria-disabled="true" title="La mappa non è disponibile al momento">Mappa</a>
+        <a class="head-btn" href="mappa.html">Mappa</a>
         <a class="head-btn head-btn--full" href="aggiungi-locale.html">Aggiungi locale</a>
       </nav>
     </div>
@@ -116,7 +114,7 @@
 
   <footer>
     Dati estratti automaticamente dai siti ufficiali dei locali e da fonti pubbliche (zero.eu, Songkick, RomaToday).<br>
-    <span style="opacity:0.6">© 2026 SuonaRoma — AgoraSonora - ideazione Nycheia</span>
+    <span style="opacity:0.6">© 2026 SuonaRoma — AgoraSonora - ideazione <a href="https://limey.io/nycheia" target="_blank" rel="noopener" title="Nycheia — limey.io">Nycheia</a></span>
   </footer>
 </div>
 <noscript>Attiva JavaScript per vedere l'archivio dei locali.</noscript>
@@ -125,8 +123,11 @@
 <script src="data/meta.js"></script>
 <script>
 'use strict';
-/* SuonaRoma Live v21 · pagina Locali — archivio dei locali con ricerca
-   (comportamento recuperato dalla pagina locali.html del progetto originario v13) */
+/* SuonaRoma Live v23 · pagina Locali — archivio dei locali con ricerca
+   (comportamento recuperato dalla pagina locali.html del progetto originario v13)
+   v22: mappa di nuovo collegata (fornitore tile Esri, vedi mappa.html).
+   v23: il link "Indicazioni" ora porta a OpenStreetMap;
+        in calce "Nycheia" è un link a https://limey.io/nycheia. */
 
 function esc(s) {
   return String(s == null ? '' : s)
@@ -181,7 +182,7 @@ function cardHTML(v) {
     '<div class="venue-links">' +
       '<a href="index.html?locale=' + esc(String(v.id)) + '">' + (n ? 'Prossimi eventi' : 'Cerca eventi') + '</a>' +
       (site ? '<a class="solid" href="' + esc(site) + '" target="_blank" rel="noopener">Sito ufficiale</a>' : '') +
-      (v.lat && v.lng ? '<a href="https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent((v.indirizzo || '') + ', Roma') + '" target="_blank" rel="noopener">Indicazioni</a>' : '') +
+      (v.lat && v.lng ? '<a href="https://www.openstreetmap.org/directions?to=' + encodeURIComponent(v.lat + ',' + v.lng) + '" target="_blank" rel="noopener" title="Indicazioni stradali su OpenStreetMap">Indicazioni</a>' : '') +
     '</div>' +
     '</article>';
 }

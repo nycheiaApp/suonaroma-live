@@ -1,16 +1,17 @@
 ════════════════════════════════════════════════════════════
  SuonaRoma Live · singola pagina con layout "Roma Live Music"
- ════════════════════════════════════════════════════════════
+ costruita sullo schema dati e sull'automazione di SuonaRoma v13
+════════════════════════════════════════════════════════════
 
 COSA È
 
   Un sito di una sola pagina (index.html) che riprende il layout
   "Roma Live Music" (banner rosso, intestazione con statistiche,
   filtri a chip, lista eventi raggruppata per giorno) e lo collega
-  alla struttura dati:
+  alla struttura dati di SuonaRoma v13:
 
-    data/locali.json + data/locali.js   24 locali 
-    data/eventi.json  + data/eventi.js  archivio eventi 
+    data/locali.json + data/locali.js   24 locali (schema v13)
+    data/eventi.json  + data/eventi.js  archivio eventi (schema v13)
     data/meta.js                        timestamp ultima estrazione (NUOVO)
     tools/                              estrattore + config + rapporto
     .github/workflows/                  aggiornamento automatico giornaliero
@@ -220,3 +221,62 @@ COSA NON FUNZIONA (tutto dipende dai siti esterni, non dal codice)
     suonaroma-live/ (prima erano alla radice dell'archivio).
   · Modificati: index.html, locali.html, mappa.html,
     aggiungi-locale.html (tutti e quattro sostituiti nel repository).
+
+── AGGIORNAMENTO v22 (nov. 2026) · MAPPA RIPRISTINATA — fonte Esri come nel progetto originario ──
+
+  · La mappa torna attiva e il pulsante "Mappa" è di nuovo cliccabile
+    su tutte le pagine.
+  · Cosa era successo: le fonti cartografiche volontarie di
+    OpenStreetMap (tile.openstreetmap.org, ma anche i mirror
+    tile.openstreetmap.de e tile.openstreetmap.fr) bloccano di
+    striscio le pagine web ospitate su hosting esterno, come
+    pages.dev. Il blocco arriva travestito: invece dell'errore 403
+    visibile, il server manda un'immagine di blocco con risposta
+    "200 OK", così il ripiego automatico sulla fonte successiva non
+    scattava mai e la mappa restava grigia.
+  · La soluzione è quella che avevamo all'inizio: la cartina arriva
+    da Esri (World Street Map, server.arcgisonline.com), il fornitore
+    principale del progetto originario v13. È un servizio commerciale
+    ad alta disponibilità, non blocca i siti esterni e non chiede
+    chiavi API. Le fonti OpenStreetMap restano come riserve, nel caso
+    Esri un giorno rispondesse male.
+  · Tornata anche la "verifica preventiva" dello zip originale: prima
+    di collegare una fonte, la pagina scarica una tile di prova e
+    controlla che sia una cartina vera (test sui pixel di una zona di
+    oceano: se non è blu, è una pagina di blocco) e passa
+    automaticamente alla fonte successiva. Così anche un eventuale
+    blocco travestito non lascia più la mappa grigia.
+  · Modificati: tutti e quattro i file HTML (solo mappa.html per la
+    logica della cartina; sugli altri tre è cambiato soltanto il
+    pulsante "Mappa", di nuovo collegato).
+  · Nota: la scritta sotto la mappa ora cita "Cartografia © Esri ·
+    © OpenStreetMap contributors", come richiede la fonte principale.
+
+── AGGIORNAMENTO v23 (nov. 2026) · ZERO GOOGLE + LINK NYCHEIA ──
+
+  · Eliminati tutti i riferimenti e le risorse Google dal progetto:
+    - Il link "Indicazioni" delle schede locale (pagine Locali e Mappa)
+      non porta più a Google Maps: ora apre la ricerca stradale di
+      OpenStreetMap (https://www.openstreetmap.org/directions?to=LAT,LNG,
+      con le coordinate precise del locale già impostate come destinazione).
+      OpenStreetMap era già la fonte dei dati cartografici del sito.
+    - Tolta la citazione "(Google Sites)" dalla nota del locale 20
+      (Traffic) in tools/config_scraping.json.
+  · Il resto non conteneva nulla di Google: nessun Google Font (i font
+    sono di sistema), nessuna Analytics/Tag Manager, nessun CDN
+    esterno (Leaflet è incluso in css/ e js/), le cartine usano Esri e
+    OpenStreetMap. L'unica occorrenza residua della parola "Google" è
+    una stringa interna di riconoscimento del browser dentro la
+    libreria Leaflet (js/leaflet.min.js): non è un collegamento né una
+    risorsa, e toccarla altererebbe il comportamento della libreria.
+  · In calce a ogni pagina, nel testo "© 2026 SuonaRoma — AgoraSonora -
+    ideazione Nycheia", la parola "Nycheia" è ora un link a
+    https://limey.io/nycheia (si apre in una nuova scheda). Stesso
+    trattamento per la riga "SuonaRoma è una ideazione Nycheia · © 2026"
+    nella colonna sinistra della pagina "Aggiungi locale".
+  · Modificati: index.html, locali.html, mappa.html,
+    aggiungi-locale.html, tools/config_scraping.json.
+  · Pacchetto zip: suonaRomaLive-v23.zip, con dentro la cartella
+    suonaroma-live/ (stessa struttura delle versioni precedenti). Le
+    versioni successive continuano la numerazione (v24, v25, …): ogni
+    aggiornamento verrà consegnato come suonaRomaLive-vNN.zip.

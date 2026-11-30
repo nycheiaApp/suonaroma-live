@@ -26,8 +26,6 @@
   .head-btn--full { background: var(--red); color: #fff; }
   .head-btn--full:hover { background: #8a2823; border-color: #8a2823; }
   .head-btn.current { background: var(--red-light); border-color: var(--red); color: var(--red); }
-  /* i3 v21: pulsante Mappa temporaneamente disattivato */
-  .head-btn--off, .head-btn--off:hover { background: #f7f6f5; color: #b9b0ae; border-color: #d8d4d2; cursor: not-allowed; }
   h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 6px; }
   h1 span { color: var(--red); }
   .subtitle { color: var(--muted); font-size: 14px; }
@@ -41,6 +39,7 @@
     font-size: 12px; color: var(--muted); line-height: 1.7; border-radius: 0 6px 6px 0; }
   .aggiungi-note span { color: var(--red); font-weight: 700; }
   .aggiungi-bottom { font-size: 10.5px; color: var(--muted); letter-spacing: 0.05em; }
+  .aggiungi-bottom a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
   .form-section { margin-bottom: 26px; }
   .form-section-title { font-size: 15px; font-weight: 700; margin-bottom: 14px; padding-bottom: 8px;
     border-bottom: 1px solid var(--border); display: flex; align-items: baseline; gap: 8px; }
@@ -105,7 +104,7 @@
       <nav class="head-nav" aria-label="Altre sezioni del sito">
         <a class="head-btn" href="index.html">Eventi</a>
         <a class="head-btn" href="locali.html">Locali</a>
-        <a class="head-btn head-btn--off" aria-disabled="true" title="La mappa non è disponibile al momento">Mappa</a>
+        <a class="head-btn" href="mappa.html">Mappa</a>
         <a class="head-btn head-btn--full current" href="aggiungi-locale.html">Aggiungi locale</a>
       </nav>
     </div>
@@ -125,7 +124,7 @@
       </div>
       <div class="aggiungi-note">I campi contrassegnati con <span>*</span> sono obbligatori. Più
       informazioni fornisci, più velocemente potremo aggiungere il locale all'archivio.</div>
-      <div class="aggiungi-bottom">SuonaRoma è una ideazione Nycheia · © 2026</div>
+      <div class="aggiungi-bottom">SuonaRoma è una ideazione <a href="https://limey.io/nycheia" target="_blank" rel="noopener" title="Nycheia — limey.io">Nycheia</a> · © 2026</div>
     </div>
 
     <!-- colonna form (struttura recuperata da aggiungi-locale.html del progetto originario v13) -->
@@ -250,15 +249,17 @@
 
   <footer>
     Dati estratti automaticamente dai siti ufficiali dei locali e da fonti pubbliche (zero.eu, Songkick, RomaToday).<br>
-    <span style="opacity:0.6">© 2026 SuonaRoma — AgoraSonora - ideazione Nycheia</span>
+    <span style="opacity:0.6">© 2026 SuonaRoma — AgoraSonora - ideazione <a href="https://limey.io/nycheia" target="_blank" rel="noopener" title="Nycheia — limey.io">Nycheia</a></span>
   </footer>
 </div>
 <script>
 'use strict';
-/* SuonaRoma Live v21 · pagina Aggiungi locale — comportamento recuperato dal progetto
+/* SuonaRoma Live v23 · pagina Aggiungi locale — comportamento recuperato dal progetto
    originario v13: la segnalazione parte con il client di posta a nycheia@proton.me.
    i1 v21: ora sono obbligatori anche Quartiere/Zona, Sito web, Descrizione breve
-   e l'email di chi segnala. */
+   e l'email di chi segnala.
+   v22: mappa di nuovo collegata (fornitore tile Esri, vedi mappa.html).
+   v23: "Nycheia" in calce è un link a https://limey.io/nycheia. */
 
 const GENERI = ['Jazz','Blues','Rock','Pop','Indie','Folk','Classica','Elettronica','Metal','R&B','Soul','Funk','Swing','Latino','Country','Sperimentale','Contemporanea'];
 const selGeneri = new Set();

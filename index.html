@@ -32,8 +32,6 @@
   .head-btn--full { background: var(--red); color: #fff; }
   .head-btn--full:hover { background: #8a2823; border-color: #8a2823; }
   .head-btn.current { background: var(--red-light); border-color: var(--red); color: var(--red); }
-  /* i3 v21: pulsante Mappa temporaneamente disattivato */
-  .head-btn--off, .head-btn--off:hover { background: #f7f6f5; color: #b9b0ae; border-color: #d8d4d2; cursor: not-allowed; }
   .subtitle { color: var(--muted); font-size: 14px; }
   .meta-row { display: flex; flex-wrap: wrap; gap: 16px; align-items: baseline; margin-top: 12px; font-size: 13px; color: var(--muted); }
   .meta-row b { color: var(--text); font-weight: 600; }
@@ -110,7 +108,7 @@
       <h1>SuonaRoma <span>Live</span></h1>
       <nav class="head-nav" aria-label="Altre sezioni del sito">
         <a class="head-btn" href="locali.html">Locali</a>
-        <a class="head-btn head-btn--off" aria-disabled="true" title="La mappa non è disponibile al momento">Mappa</a>
+        <a class="head-btn" href="mappa.html">Mappa</a>
         <a class="head-btn head-btn--full" href="aggiungi-locale.html">Aggiungi locale</a>
       </nav>
     </div>
@@ -153,7 +151,7 @@
   <div class="events" id="events-list"></div>
   <footer>
     Dati estratti automaticamente dai siti ufficiali dei locali e da fonti pubbliche (zero.eu, Songkick, RomaToday).<br>
-    <span style="opacity:0.6">© 2026 SuonaRoma — AgoraSonora - ideazione Nycheia</span>
+    <span style="opacity:0.6">© 2026 SuonaRoma — AgoraSonora - ideazione <a href="https://limey.io/nycheia" target="_blank" rel="noopener" title="Nycheia — limey.io">Nycheia</a></span>
   </footer>
   </div>
 </div>
@@ -163,9 +161,12 @@
 <script src="data/meta.js"></script>
 <script>
 'use strict';
-/* SuonaRoma Live v21 — singola pagina su schema dati SuonaRoma v13
+/* SuonaRoma Live v23 — singola pagina su schema dati SuonaRoma v13
    Dati: window.LOCALI_DATA (24 locali), window.EVENTI_DATA (eventi futuri),
-         window.SUONAROMA_META (timestamp ultima estrazione). */
+         window.SUONAROMA_META (timestamp ultima estrazione).
+   v22: mappa di nuovo collegata (fornitore tile Esri, vedi mappa.html).
+   v23: indicazioni stradali delle pagine Locali e Mappa su OpenStreetMap;
+        in calce "Nycheia" è ora un link a https://limey.io/nycheia. */
 
 const venueById = {};
 (window.LOCALI_DATA || []).forEach(v => { venueById[v.id] = v; });
