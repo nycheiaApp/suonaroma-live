@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-11-29T21:48:33+01:00",
+ "eseguito_il": "2026-12-01T21:38:10+01:00",
  "giorni_avanzo": 365,
  "locali_aggiornati": 14,
  "locali_totali": 24,
- "eventi_totali": 141,
- "eventi_passati_eliminati": 11,
+ "eventi_totali": 142,
+ "eventi_passati_eliminati": 15,
  "doppioni_fusi": 1,
  "dettaglio": [
   {
@@ -12,24 +12,24 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 9,
-   "rimossi_vecchi": 5
+   "estratti": 8,
+   "rimossi_vecchi": 7
   },
   {
    "id": 2,
    "nome": "Auditorium Parco della Musica",
    "fonte": "html_apm",
    "stato": "ok",
-   "estratti": 19,
-   "rimossi_vecchi": 12
+   "estratti": 22,
+   "rimossi_vecchi": 15
   },
   {
    "id": 3,
    "nome": "Casa del Jazz",
    "fonte": "html_cdj",
    "stato": "ok",
-   "estratti": 29,
-   "rimossi_vecchi": 29
+   "estratti": 27,
+   "rimossi_vecchi": 27
   },
   {
    "id": 4,
@@ -42,7 +42,7 @@
    "id": 5,
    "nome": "Fonclea",
    "fonte": null,
-   "stato": "sito ufficiale protetto da verifica anti-bot (challenge JavaScript)",
+   "stato": "fonte non disponibile (ical: 0 eventi; wp_json: saltato (non WordPress); jsonld: 0 eventi; html_testo: 0 eventi)",
    "estratti": 0
   },
   {
@@ -58,8 +58,8 @@
    "nome": "Vinile",
    "fonte": "html_vinile",
    "stato": "ok",
-   "estratti": 3,
-   "rimossi_vecchi": 3
+   "estratti": 4,
+   "rimossi_vecchi": 2
   },
   {
    "id": 8,
@@ -73,7 +73,7 @@
    "nome": "CrossRoads Live Club",
    "fonte": "ical",
    "stato": "ok",
-   "estratti": 12,
+   "estratti": 13,
    "rimossi_vecchi": 12
   },
   {
@@ -94,16 +94,17 @@
   {
    "id": 12,
    "nome": "Alcazar Live",
-   "fonte": null,
-   "stato": "fonte non disponibile (html_zero: 0 eventi; ical: 0 eventi; wp_json: 0 eventi; jsonld: 0 eventi; html_testo: 0 eventi)",
-   "estratti": 0
+   "fonte": "html_zero",
+   "stato": "ok",
+   "estratti": 1,
+   "rimossi_vecchi": 0
   },
   {
    "id": 13,
    "nome": "Atlantico Live",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 1,
+   "estratti": 2,
    "rimossi_vecchi": 1
   },
   {
@@ -132,16 +133,16 @@
    "nome": "Monk Club",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 8,
-   "rimossi_vecchi": 9
+   "estratti": 9,
+   "rimossi_vecchi": 8
   },
   {
    "id": 18,
    "nome": "Fanfulla 5/a",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 28,
-   "rimossi_vecchi": 28
+   "estratti": 27,
+   "rimossi_vecchi": 26
   },
   {
    "id": 19,
@@ -163,22 +164,21 @@
    "nome": "Wishlist Club",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 3,
-   "rimossi_vecchi": 3
+   "estratti": 2,
+   "rimossi_vecchi": 2
   },
   {
    "id": 22,
    "nome": "Orion Club",
-   "fonte": "html_zero",
-   "stato": "ok",
-   "estratti": 1,
-   "rimossi_vecchi": 1
+   "fonte": null,
+   "stato": "fonte non disponibile (html_zero: 0 eventi; html_testo: 0 eventi)",
+   "estratti": 0
   },
   {
    "id": 23,
    "nome": "L'Asino che Vola",
    "fonte": null,
-   "stato": "sito ufficiale protetto da verifica anti-bot (challenge JavaScript) · fonti alternative: html_zero: 0 eventi",
+   "stato": "fonte non disponibile (ical: 0 eventi; wp_json: 0 eventi; jsonld: 0 eventi; html_testo: 0 eventi; html_zero: 0 eventi)",
    "estratti": 0
   },
   {
@@ -187,7 +187,7 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 18,
-   "rimossi_vecchi": 18
+   "rimossi_vecchi": 17
   }
  ]
 }
