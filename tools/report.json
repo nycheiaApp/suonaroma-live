@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-12-01T21:38:10+01:00",
+ "eseguito_il": "2026-12-02T17:37:51+01:00",
  "giorni_avanzo": 365,
  "locali_aggiornati": 14,
  "locali_totali": 24,
- "eventi_totali": 142,
- "eventi_passati_eliminati": 15,
+ "eventi_totali": 146,
+ "eventi_passati_eliminati": 4,
  "doppioni_fusi": 1,
  "dettaglio": [
   {
@@ -12,7 +12,7 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 8,
+   "estratti": 7,
    "rimossi_vecchi": 7
   },
   {
@@ -20,15 +20,15 @@
    "nome": "Auditorium Parco della Musica",
    "fonte": "html_apm",
    "stato": "ok",
-   "estratti": 22,
-   "rimossi_vecchi": 15
+   "estratti": 23,
+   "rimossi_vecchi": 22
   },
   {
    "id": 3,
    "nome": "Casa del Jazz",
    "fonte": "html_cdj",
    "stato": "ok",
-   "estratti": 27,
+   "estratti": 28,
    "rimossi_vecchi": 27
   },
   {
@@ -56,10 +56,9 @@
   {
    "id": 7,
    "nome": "Vinile",
-   "fonte": "html_vinile",
-   "stato": "ok",
-   "estratti": 4,
-   "rimossi_vecchi": 2
+   "fonte": null,
+   "stato": "sito non raggiungibile (timeout (nessuna risposta entro 15s))",
+   "estratti": 0
   },
   {
    "id": 8,
@@ -74,30 +73,31 @@
    "fonte": "ical",
    "stato": "ok",
    "estratti": 13,
-   "rimossi_vecchi": 12
+   "rimossi_vecchi": 13
   },
   {
    "id": 10,
    "nome": "Geronimo's Live Music Club",
-   "fonte": null,
-   "stato": "sito non raggiungibile (rete non raggiungibile)",
-   "estratti": 0
+   "fonte": "html_testo",
+   "stato": "ok",
+   "estratti": 1,
+   "rimossi_vecchi": 0
   },
   {
    "id": 11,
    "nome": "Palazzo dello Sport (PalaEur)",
    "fonte": "html_romatoday",
    "stato": "ok",
-   "estratti": 4,
-   "rimossi_vecchi": 3
+   "estratti": 3,
+   "rimossi_vecchi": 2
   },
   {
    "id": 12,
    "nome": "Alcazar Live",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 1,
-   "rimossi_vecchi": 0
+   "estratti": 5,
+   "rimossi_vecchi": 1
   },
   {
    "id": 13,
@@ -105,7 +105,7 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 2,
-   "rimossi_vecchi": 1
+   "rimossi_vecchi": 2
   },
   {
    "id": 14,
@@ -133,15 +133,15 @@
    "nome": "Monk Club",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 9,
-   "rimossi_vecchi": 8
+   "estratti": 10,
+   "rimossi_vecchi": 9
   },
   {
    "id": 18,
    "nome": "Fanfulla 5/a",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 27,
+   "estratti": 26,
    "rimossi_vecchi": 26
   },
   {
@@ -164,7 +164,7 @@
    "nome": "Wishlist Club",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 2,
+   "estratti": 3,
    "rimossi_vecchi": 2
   },
   {
@@ -186,7 +186,7 @@
    "nome": "Trenta Formiche",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 18,
+   "estratti": 16,
    "rimossi_vecchi": 17
   }
  ]
