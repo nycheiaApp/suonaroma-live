@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-12-02T17:37:51+01:00",
+ "eseguito_il": "2026-12-03T19:39:48+01:00",
  "giorni_avanzo": 365,
  "locali_aggiornati": 14,
  "locali_totali": 24,
- "eventi_totali": 146,
- "eventi_passati_eliminati": 4,
+ "eventi_totali": 152,
+ "eventi_passati_eliminati": 3,
  "doppioni_fusi": 1,
  "dettaglio": [
   {
@@ -12,8 +12,8 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 7,
-   "rimossi_vecchi": 7
+   "estratti": 11,
+   "rimossi_vecchi": 6
   },
   {
    "id": 2,
@@ -21,15 +21,15 @@
    "fonte": "html_apm",
    "stato": "ok",
    "estratti": 23,
-   "rimossi_vecchi": 22
+   "rimossi_vecchi": 23
   },
   {
    "id": 3,
    "nome": "Casa del Jazz",
    "fonte": "html_cdj",
    "stato": "ok",
-   "estratti": 28,
-   "rimossi_vecchi": 27
+   "estratti": 31,
+   "rimossi_vecchi": 28
   },
   {
    "id": 4,
@@ -56,9 +56,10 @@
   {
    "id": 7,
    "nome": "Vinile",
-   "fonte": null,
-   "stato": "sito non raggiungibile (timeout (nessuna risposta entro 15s))",
-   "estratti": 0
+   "fonte": "html_vinile",
+   "stato": "ok",
+   "estratti": 4,
+   "rimossi_vecchi": 4
   },
   {
    "id": 8,
@@ -78,10 +79,9 @@
   {
    "id": 10,
    "nome": "Geronimo's Live Music Club",
-   "fonte": "html_testo",
-   "stato": "ok",
-   "estratti": 1,
-   "rimossi_vecchi": 0
+   "fonte": null,
+   "stato": "sito non raggiungibile (HTTP 403 (blocco anti-bot o limite richieste))",
+   "estratti": 0
   },
   {
    "id": 11,
@@ -97,7 +97,7 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 5,
-   "rimossi_vecchi": 1
+   "rimossi_vecchi": 5
   },
   {
    "id": 13,
@@ -134,7 +134,7 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 10,
-   "rimossi_vecchi": 9
+   "rimossi_vecchi": 10
   },
   {
    "id": 18,
@@ -142,7 +142,7 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 26,
-   "rimossi_vecchi": 26
+   "rimossi_vecchi": 25
   },
   {
    "id": 19,
@@ -165,7 +165,7 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 3,
-   "rimossi_vecchi": 2
+   "rimossi_vecchi": 3
   },
   {
    "id": 22,
@@ -187,7 +187,7 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 16,
-   "rimossi_vecchi": 17
+   "rimossi_vecchi": 16
   }
  ]
 }

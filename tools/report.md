@@ -1,23 +1,23 @@
 # Rapporto aggiornamento eventi SuonaRoma
 
-- Eseguito il: **2026-12-02T17:37:51+01:00** (ora italiana)
+- Eseguito il: **2026-12-03T19:39:48+01:00** (ora italiana)
 - Locali aggiornati: **14 / 24**
-- Eventi totali in archivio: **146** (solo da oggi in poi)
-- Eventi passati eliminati: **4**
+- Eventi totali in archivio: **152** (solo da oggi in poi)
+- Eventi passati eliminati: **3**
 - Doppioni fusi: **1**
 
 | Locale | Fonte / stato | Eventi |
 |---|---|---|
-| Alexanderplatz Jazz Club | html_wix | 7 |
+| Alexanderplatz Jazz Club | html_wix | 11 |
 | Auditorium Parco della Musica | html_apm | 23 |
-| Casa del Jazz | html_cdj | 28 |
+| Casa del Jazz | html_cdj | 31 |
 | Big Mama Blues Club | disattivato: bigmama.it non è più il sito del locale (oggi mostra un sito di formazione sanitaria EUPATI, verificato il 4/11/2026); il locale pubblica la programmazione solo su Facebook (@bigmamaroma), non leggibile senza login | 0 |
 | Fonclea | fonte non disponibile (ical: 0 eventi; wp_json: saltato (non WordPress); jsonld: 0 eventi; html_testo: 0 eventi) | 0 |
 | Largo Venue | html_zero | 5 |
-| Vinile | sito non raggiungibile (timeout (nessuna risposta entro 15s)) | 0 |
+| Vinile | html_vinile | 4 |
 | Stazione Birra | fonte non disponibile (ical: 0 eventi; wp_json: saltato (non WordPress); jsonld: 0 eventi; html_testo: 0 eventi) | 0 |
 | CrossRoads Live Club | ical | 13 |
-| Geronimo's Live Music Club | html_testo | 1 |
+| Geronimo's Live Music Club | sito non raggiungibile (HTTP 403 (blocco anti-bot o limite richieste)) | 0 |
 | Palazzo dello Sport (PalaEur) | html_romatoday | 3 |
 | Alcazar Live | html_zero | 5 |
 | Atlantico Live | html_zero | 2 |
