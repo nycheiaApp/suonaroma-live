@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-12-03T19:39:48+01:00",
+ "eseguito_il": "2026-12-04T19:47:25+01:00",
  "giorni_avanzo": 365,
- "locali_aggiornati": 14,
+ "locali_aggiornati": 15,
  "locali_totali": 24,
- "eventi_totali": 152,
- "eventi_passati_eliminati": 3,
+ "eventi_totali": 158,
+ "eventi_passati_eliminati": 6,
  "doppioni_fusi": 1,
  "dettaglio": [
   {
@@ -13,15 +13,15 @@
    "fonte": "html_wix",
    "stato": "ok",
    "estratti": 11,
-   "rimossi_vecchi": 6
+   "rimossi_vecchi": 10
   },
   {
    "id": 2,
    "nome": "Auditorium Parco della Musica",
    "fonte": "html_apm",
    "stato": "ok",
-   "estratti": 23,
-   "rimossi_vecchi": 23
+   "estratti": 22,
+   "rimossi_vecchi": 22
   },
   {
    "id": 3,
@@ -29,7 +29,7 @@
    "fonte": "html_cdj",
    "stato": "ok",
    "estratti": 31,
-   "rimossi_vecchi": 28
+   "rimossi_vecchi": 31
   },
   {
    "id": 4,
@@ -59,7 +59,7 @@
    "fonte": "html_vinile",
    "stato": "ok",
    "estratti": 4,
-   "rimossi_vecchi": 4
+   "rimossi_vecchi": 3
   },
   {
    "id": 8,
@@ -80,7 +80,7 @@
    "id": 10,
    "nome": "Geronimo's Live Music Club",
    "fonte": null,
-   "stato": "sito non raggiungibile (HTTP 403 (blocco anti-bot o limite richieste))",
+   "stato": "sito non raggiungibile (rete non raggiungibile)",
    "estratti": 0
   },
   {
@@ -96,7 +96,7 @@
    "nome": "Alcazar Live",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 5,
+   "estratti": 4,
    "rimossi_vecchi": 5
   },
   {
@@ -134,14 +134,14 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 10,
-   "rimossi_vecchi": 10
+   "rimossi_vecchi": 9
   },
   {
    "id": 18,
    "nome": "Fanfulla 5/a",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 26,
+   "estratti": 25,
    "rimossi_vecchi": 25
   },
   {
@@ -170,9 +170,10 @@
   {
    "id": 22,
    "nome": "Orion Club",
-   "fonte": null,
-   "stato": "fonte non disponibile (html_zero: 0 eventi; html_testo: 0 eventi)",
-   "estratti": 0
+   "fonte": "html_testo",
+   "stato": "ok",
+   "estratti": 10,
+   "rimossi_vecchi": 0
   },
   {
    "id": 23,
@@ -186,8 +187,8 @@
    "nome": "Trenta Formiche",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 16,
-   "rimossi_vecchi": 16
+   "estratti": 15,
+   "rimossi_vecchi": 15
   }
  ]
 }
