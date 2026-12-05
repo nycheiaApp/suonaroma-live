@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-12-04T19:47:25+01:00",
+ "eseguito_il": "2026-12-05T19:52:41+01:00",
  "giorni_avanzo": 365,
  "locali_aggiornati": 15,
  "locali_totali": 24,
- "eventi_totali": 158,
- "eventi_passati_eliminati": 6,
+ "eventi_totali": 148,
+ "eventi_passati_eliminati": 9,
  "doppioni_fusi": 1,
  "dettaglio": [
   {
@@ -12,7 +12,7 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 11,
+   "estratti": 10,
    "rimossi_vecchi": 10
   },
   {
@@ -28,8 +28,8 @@
    "nome": "Casa del Jazz",
    "fonte": "html_cdj",
    "stato": "ok",
-   "estratti": 31,
-   "rimossi_vecchi": 31
+   "estratti": 29,
+   "rimossi_vecchi": 29
   },
   {
    "id": 4,
@@ -58,7 +58,7 @@
    "nome": "Vinile",
    "fonte": "html_vinile",
    "stato": "ok",
-   "estratti": 4,
+   "estratti": 3,
    "rimossi_vecchi": 3
   },
   {
@@ -73,8 +73,8 @@
    "nome": "CrossRoads Live Club",
    "fonte": "ical",
    "stato": "ok",
-   "estratti": 13,
-   "rimossi_vecchi": 13
+   "estratti": 12,
+   "rimossi_vecchi": 12
   },
   {
    "id": 10,
@@ -96,8 +96,8 @@
    "nome": "Alcazar Live",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 4,
-   "rimossi_vecchi": 5
+   "estratti": 2,
+   "rimossi_vecchi": 3
   },
   {
    "id": 13,
@@ -134,15 +134,15 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 10,
-   "rimossi_vecchi": 9
+   "rimossi_vecchi": 10
   },
   {
    "id": 18,
    "nome": "Fanfulla 5/a",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 25,
-   "rimossi_vecchi": 25
+   "estratti": 24,
+   "rimossi_vecchi": 24
   },
   {
    "id": 19,
@@ -172,8 +172,8 @@
    "nome": "Orion Club",
    "fonte": "html_testo",
    "stato": "ok",
-   "estratti": 10,
-   "rimossi_vecchi": 0
+   "estratti": 9,
+   "rimossi_vecchi": 9
   },
   {
    "id": 23,
@@ -187,8 +187,8 @@
    "nome": "Trenta Formiche",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 15,
-   "rimossi_vecchi": 15
+   "estratti": 14,
+   "rimossi_vecchi": 14
   }
  ]
 }
