@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-12-05T19:52:41+01:00",
+ "eseguito_il": "2026-12-06T18:42:12+01:00",
  "giorni_avanzo": 365,
  "locali_aggiornati": 15,
  "locali_totali": 24,
- "eventi_totali": 148,
- "eventi_passati_eliminati": 9,
+ "eventi_totali": 136,
+ "eventi_passati_eliminati": 16,
  "doppioni_fusi": 1,
  "dettaglio": [
   {
@@ -12,24 +12,24 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 10,
-   "rimossi_vecchi": 10
+   "estratti": 9,
+   "rimossi_vecchi": 9
   },
   {
    "id": 2,
    "nome": "Auditorium Parco della Musica",
    "fonte": "html_apm",
    "stato": "ok",
-   "estratti": 22,
-   "rimossi_vecchi": 22
+   "estratti": 21,
+   "rimossi_vecchi": 18
   },
   {
    "id": 3,
    "nome": "Casa del Jazz",
    "fonte": "html_cdj",
    "stato": "ok",
-   "estratti": 29,
-   "rimossi_vecchi": 29
+   "estratti": 27,
+   "rimossi_vecchi": 27
   },
   {
    "id": 4,
@@ -50,16 +50,16 @@
    "nome": "Largo Venue",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 5,
-   "rimossi_vecchi": 5
+   "estratti": 4,
+   "rimossi_vecchi": 4
   },
   {
    "id": 7,
    "nome": "Vinile",
    "fonte": "html_vinile",
    "stato": "ok",
-   "estratti": 3,
-   "rimossi_vecchi": 3
+   "estratti": 2,
+   "rimossi_vecchi": 2
   },
   {
    "id": 8,
@@ -73,23 +73,24 @@
    "nome": "CrossRoads Live Club",
    "fonte": "ical",
    "stato": "ok",
-   "estratti": 12,
-   "rimossi_vecchi": 12
+   "estratti": 11,
+   "rimossi_vecchi": 11
   },
   {
    "id": 10,
    "nome": "Geronimo's Live Music Club",
-   "fonte": null,
-   "stato": "sito non raggiungibile (rete non raggiungibile)",
-   "estratti": 0
+   "fonte": "html_testo",
+   "stato": "ok",
+   "estratti": 1,
+   "rimossi_vecchi": 0
   },
   {
    "id": 11,
    "nome": "Palazzo dello Sport (PalaEur)",
    "fonte": "html_romatoday",
    "stato": "ok",
-   "estratti": 3,
-   "rimossi_vecchi": 2
+   "estratti": 2,
+   "rimossi_vecchi": 1
   },
   {
    "id": 12,
@@ -97,7 +98,7 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 2,
-   "rimossi_vecchi": 3
+   "rimossi_vecchi": 2
   },
   {
    "id": 13,
@@ -133,16 +134,16 @@
    "nome": "Monk Club",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 10,
-   "rimossi_vecchi": 10
+   "estratti": 9,
+   "rimossi_vecchi": 9
   },
   {
    "id": 18,
    "nome": "Fanfulla 5/a",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 24,
-   "rimossi_vecchi": 24
+   "estratti": 23,
+   "rimossi_vecchi": 23
   },
   {
    "id": 19,
@@ -154,10 +155,9 @@
   {
    "id": 20,
    "nome": "Traffic Live",
-   "fonte": "html_zero",
-   "stato": "ok",
-   "estratti": 1,
-   "rimossi_vecchi": 1
+   "fonte": null,
+   "stato": "fonte non disponibile (html_zero: 0 eventi; ical: 0 eventi; wp_json: saltato (non WordPress); jsonld: 0 eventi; html_testo: 0 eventi)",
+   "estratti": 0
   },
   {
    "id": 21,
@@ -172,8 +172,8 @@
    "nome": "Orion Club",
    "fonte": "html_testo",
    "stato": "ok",
-   "estratti": 9,
-   "rimossi_vecchi": 9
+   "estratti": 8,
+   "rimossi_vecchi": 8
   },
   {
    "id": 23,
@@ -187,8 +187,8 @@
    "nome": "Trenta Formiche",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 14,
-   "rimossi_vecchi": 14
+   "estratti": 13,
+   "rimossi_vecchi": 13
   }
  ]
 }
