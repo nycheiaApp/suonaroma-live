@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-12-07T22:29:29+01:00",
+ "eseguito_il": "2026-12-08T20:41:53+01:00",
  "giorni_avanzo": 365,
- "locali_aggiornati": 15,
+ "locali_aggiornati": 14,
  "locali_totali": 24,
- "eventi_totali": 130,
- "eventi_passati_eliminati": 16,
+ "eventi_totali": 123,
+ "eventi_passati_eliminati": 10,
  "doppioni_fusi": 1,
  "dettaglio": [
   {
@@ -12,7 +12,7 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 8,
+   "estratti": 7,
    "rimossi_vecchi": 7
   },
   {
@@ -21,7 +21,7 @@
    "fonte": "html_apm",
    "stato": "ok",
    "estratti": 18,
-   "rimossi_vecchi": 14
+   "rimossi_vecchi": 15
   },
   {
    "id": 3,
@@ -50,16 +50,15 @@
    "nome": "Largo Venue",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 4,
-   "rimossi_vecchi": 4
+   "estratti": 3,
+   "rimossi_vecchi": 3
   },
   {
    "id": 7,
    "nome": "Vinile",
-   "fonte": "html_vinile",
-   "stato": "ok",
-   "estratti": 1,
-   "rimossi_vecchi": 1
+   "fonte": null,
+   "stato": "fonte non disponibile (html_vinile: 0 eventi; html_testo: 0 eventi)",
+   "estratti": 0
   },
   {
    "id": 8,
@@ -74,7 +73,7 @@
    "fonte": "ical",
    "stato": "ok",
    "estratti": 13,
-   "rimossi_vecchi": 11
+   "rimossi_vecchi": 13
   },
   {
    "id": 10,
@@ -98,7 +97,7 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 4,
-   "rimossi_vecchi": 2
+   "rimossi_vecchi": 4
   },
   {
    "id": 13,
@@ -134,16 +133,16 @@
    "nome": "Monk Club",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 9,
-   "rimossi_vecchi": 9
+   "estratti": 7,
+   "rimossi_vecchi": 8
   },
   {
    "id": 18,
    "nome": "Fanfulla 5/a",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 22,
-   "rimossi_vecchi": 22
+   "estratti": 21,
+   "rimossi_vecchi": 21
   },
   {
    "id": 19,
@@ -187,8 +186,8 @@
    "nome": "Trenta Formiche",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 12,
-   "rimossi_vecchi": 12
+   "estratti": 11,
+   "rimossi_vecchi": 11
   }
  ]
 }
