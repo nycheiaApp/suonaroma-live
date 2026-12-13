@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-12-11T18:45:07+01:00",
+ "eseguito_il": "2026-12-13T15:54:00+01:00",
  "giorni_avanzo": 365,
  "locali_aggiornati": 15,
  "locali_totali": 24,
- "eventi_totali": 116,
- "eventi_passati_eliminati": 16,
+ "eventi_totali": 112,
+ "eventi_passati_eliminati": 26,
  "doppioni_fusi": 1,
  "dettaglio": [
   {
@@ -12,23 +12,23 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 5,
-   "rimossi_vecchi": 5
+   "estratti": 14,
+   "rimossi_vecchi": 2
   },
   {
    "id": 2,
    "nome": "Auditorium Parco della Musica",
    "fonte": "html_apm",
    "stato": "ok",
-   "estratti": 17,
-   "rimossi_vecchi": 15
+   "estratti": 16,
+   "rimossi_vecchi": 10
   },
   {
    "id": 3,
    "nome": "Casa del Jazz",
    "fonte": "html_cdj",
    "stato": "ok",
-   "estratti": 25,
+   "estratti": 23,
    "rimossi_vecchi": 23
   },
   {
@@ -50,15 +50,15 @@
    "nome": "Largo Venue",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 2,
-   "rimossi_vecchi": 2
+   "estratti": 1,
+   "rimossi_vecchi": 1
   },
   {
    "id": 7,
    "nome": "Vinile",
    "fonte": "html_vinile",
    "stato": "ok",
-   "estratti": 4,
+   "estratti": 3,
    "rimossi_vecchi": 2
   },
   {
@@ -73,8 +73,8 @@
    "nome": "CrossRoads Live Club",
    "fonte": "ical",
    "stato": "ok",
-   "estratti": 13,
-   "rimossi_vecchi": 13
+   "estratti": 11,
+   "rimossi_vecchi": 11
   },
   {
    "id": 10,
@@ -97,16 +97,16 @@
    "nome": "Alcazar Live",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 3,
-   "rimossi_vecchi": 4
+   "estratti": 1,
+   "rimossi_vecchi": 2
   },
   {
    "id": 13,
    "nome": "Atlantico Live",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 2,
-   "rimossi_vecchi": 2
+   "estratti": 1,
+   "rimossi_vecchi": 1
   },
   {
    "id": 14,
@@ -134,16 +134,16 @@
    "nome": "Monk Club",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 6,
-   "rimossi_vecchi": 6
+   "estratti": 5,
+   "rimossi_vecchi": 4
   },
   {
    "id": 18,
    "nome": "Fanfulla 5/a",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 18,
-   "rimossi_vecchi": 18
+   "estratti": 16,
+   "rimossi_vecchi": 16
   },
   {
    "id": 19,
@@ -165,15 +165,15 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 2,
-   "rimossi_vecchi": 2
+   "rimossi_vecchi": 1
   },
   {
    "id": 22,
    "nome": "Orion Club",
    "fonte": "html_testo",
    "stato": "ok",
-   "estratti": 8,
-   "rimossi_vecchi": 8
+   "estratti": 7,
+   "rimossi_vecchi": 7
   },
   {
    "id": 23,
@@ -187,7 +187,7 @@
    "nome": "Trenta Formiche",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 9,
+   "estratti": 10,
    "rimossi_vecchi": 9
   }
  ]
