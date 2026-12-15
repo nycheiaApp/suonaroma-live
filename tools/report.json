@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-12-13T15:54:00+01:00",
+ "eseguito_il": "2026-12-15T17:57:48+01:00",
  "giorni_avanzo": 365,
- "locali_aggiornati": 15,
+ "locali_aggiornati": 12,
  "locali_totali": 24,
  "eventi_totali": 112,
- "eventi_passati_eliminati": 26,
+ "eventi_passati_eliminati": 18,
  "doppioni_fusi": 1,
  "dettaglio": [
   {
@@ -12,8 +12,8 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 14,
-   "rimossi_vecchi": 2
+   "estratti": 13,
+   "rimossi_vecchi": 12
   },
   {
    "id": 2,
@@ -21,15 +21,15 @@
    "fonte": "html_apm",
    "stato": "ok",
    "estratti": 16,
-   "rimossi_vecchi": 10
+   "rimossi_vecchi": 9
   },
   {
    "id": 3,
    "nome": "Casa del Jazz",
    "fonte": "html_cdj",
    "stato": "ok",
-   "estratti": 23,
-   "rimossi_vecchi": 23
+   "estratti": 24,
+   "rimossi_vecchi": 21
   },
   {
    "id": 4,
@@ -42,7 +42,7 @@
    "id": 5,
    "nome": "Fonclea",
    "fonte": null,
-   "stato": "fonte non disponibile (ical: 0 eventi; wp_json: saltato (non WordPress); jsonld: 0 eventi; html_testo: 0 eventi)",
+   "stato": "sito ufficiale protetto da verifica anti-bot (challenge JavaScript)",
    "estratti": 0
   },
   {
@@ -50,16 +50,15 @@
    "nome": "Largo Venue",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 1,
+   "estratti": 7,
    "rimossi_vecchi": 1
   },
   {
    "id": 7,
    "nome": "Vinile",
-   "fonte": "html_vinile",
-   "stato": "ok",
-   "estratti": 3,
-   "rimossi_vecchi": 2
+   "fonte": null,
+   "stato": "sito non raggiungibile (timeout (nessuna risposta entro 15s))",
+   "estratti": 0
   },
   {
    "id": 8,
@@ -71,18 +70,17 @@
   {
    "id": 9,
    "nome": "CrossRoads Live Club",
-   "fonte": "ical",
+   "fonte": "html_songkick",
    "stato": "ok",
-   "estratti": 11,
+   "estratti": 1,
    "rimossi_vecchi": 11
   },
   {
    "id": 10,
    "nome": "Geronimo's Live Music Club",
-   "fonte": "html_testo",
-   "stato": "ok",
-   "estratti": 1,
-   "rimossi_vecchi": 0
+   "fonte": null,
+   "stato": "sito non raggiungibile (HTTP 403 (blocco anti-bot o limite richieste))",
+   "estratti": 0
   },
   {
    "id": 11,
@@ -97,8 +95,8 @@
    "nome": "Alcazar Live",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 1,
-   "rimossi_vecchi": 2
+   "estratti": 4,
+   "rimossi_vecchi": 1
   },
   {
    "id": 13,
@@ -134,7 +132,7 @@
    "nome": "Monk Club",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 5,
+   "estratti": 11,
    "rimossi_vecchi": 4
   },
   {
@@ -142,8 +140,8 @@
    "nome": "Fanfulla 5/a",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 16,
-   "rimossi_vecchi": 16
+   "estratti": 15,
+   "rimossi_vecchi": 14
   },
   {
    "id": 19,
@@ -165,21 +163,20 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 2,
-   "rimossi_vecchi": 1
+   "rimossi_vecchi": 2
   },
   {
    "id": 22,
    "nome": "Orion Club",
-   "fonte": "html_testo",
-   "stato": "ok",
-   "estratti": 7,
-   "rimossi_vecchi": 7
+   "fonte": null,
+   "stato": "fonte non disponibile (html_zero: 0 eventi)",
+   "estratti": 0
   },
   {
    "id": 23,
    "nome": "L'Asino che Vola",
    "fonte": null,
-   "stato": "fonte non disponibile (ical: 0 eventi; wp_json: 0 eventi; jsonld: 0 eventi; html_testo: 0 eventi; html_zero: 0 eventi)",
+   "stato": "sito ufficiale protetto da verifica anti-bot (challenge JavaScript) · fonti alternative: html_zero: 0 eventi",
    "estratti": 0
   },
   {
@@ -187,7 +184,7 @@
    "nome": "Trenta Formiche",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 10,
+   "estratti": 9,
    "rimossi_vecchi": 9
   }
  ]
