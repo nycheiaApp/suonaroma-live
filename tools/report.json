@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-12-16T19:45:35+01:00",
+ "eseguito_il": "2026-12-17T15:00:47+01:00",
  "giorni_avanzo": 365,
  "locali_aggiornati": 15,
  "locali_totali": 24,
- "eventi_totali": 124,
- "eventi_passati_eliminati": 4,
+ "eventi_totali": 122,
+ "eventi_passati_eliminati": 5,
  "doppioni_fusi": 1,
  "dettaglio": [
   {
@@ -12,15 +12,15 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 12,
-   "rimossi_vecchi": 12
+   "estratti": 11,
+   "rimossi_vecchi": 11
   },
   {
    "id": 2,
    "nome": "Auditorium Parco della Musica",
    "fonte": "html_apm",
    "stato": "ok",
-   "estratti": 16,
+   "estratti": 17,
    "rimossi_vecchi": 16
   },
   {
@@ -42,7 +42,7 @@
    "id": 5,
    "nome": "Fonclea",
    "fonte": null,
-   "stato": "sito ufficiale protetto da verifica anti-bot (challenge JavaScript)",
+   "stato": "fonte non disponibile (ical: 0 eventi; wp_json: saltato (non WordPress); jsonld: 0 eventi; html_testo: 0 eventi)",
    "estratti": 0
   },
   {
@@ -59,7 +59,7 @@
    "fonte": "html_vinile",
    "stato": "ok",
    "estratti": 4,
-   "rimossi_vecchi": 0
+   "rimossi_vecchi": 3
   },
   {
    "id": 8,
@@ -74,7 +74,7 @@
    "fonte": "ical",
    "stato": "ok",
    "estratti": 12,
-   "rimossi_vecchi": 1
+   "rimossi_vecchi": 12
   },
   {
    "id": 10,
@@ -142,8 +142,8 @@
    "nome": "Fanfulla 5/a",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 14,
-   "rimossi_vecchi": 14
+   "estratti": 13,
+   "rimossi_vecchi": 13
   },
   {
    "id": 19,
@@ -179,7 +179,7 @@
    "id": 23,
    "nome": "L'Asino che Vola",
    "fonte": null,
-   "stato": "sito ufficiale protetto da verifica anti-bot (challenge JavaScript) · fonti alternative: html_zero: 0 eventi",
+   "stato": "fonte non disponibile (ical: 0 eventi; wp_json: 0 eventi; jsonld: 0 eventi; html_testo: 0 eventi; html_zero: 0 eventi)",
    "estratti": 0
   },
   {
@@ -187,8 +187,8 @@
    "nome": "Trenta Formiche",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 8,
-   "rimossi_vecchi": 8
+   "estratti": 7,
+   "rimossi_vecchi": 7
   }
  ]
 }

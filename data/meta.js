@@ -1,2 +1,2 @@
 // Generato da tools/aggiorna_eventi.py — ultimo aggiornamento riuscito
-window.SUONAROMA_META = {"aggiornato": "2026-12-16T19:45:35+01:00", "eventi": 124, "locali_attivi": 15};
+window.SUONAROMA_META = {"aggiornato": "2026-12-17T15:00:47+01:00", "eventi": 122, "locali_attivi": 15};
