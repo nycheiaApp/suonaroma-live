@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-12-24T20:26:01+01:00",
+ "eseguito_il": "2026-12-25T19:39:32+01:00",
  "giorni_avanzo": 365,
- "locali_aggiornati": 16,
+ "locali_aggiornati": 15,
  "locali_totali": 24,
  "eventi_totali": 134,
- "eventi_passati_eliminati": 8,
+ "eventi_passati_eliminati": 1,
  "doppioni_fusi": 0,
  "dettaglio": [
   {
@@ -21,7 +21,7 @@
    "fonte": "html_apm",
    "stato": "ok",
    "estratti": 24,
-   "rimossi_vecchi": 20
+   "rimossi_vecchi": 24
   },
   {
    "id": 3,
@@ -59,7 +59,7 @@
    "fonte": "html_vinile",
    "stato": "ok",
    "estratti": 4,
-   "rimossi_vecchi": 4
+   "rimossi_vecchi": 3
   },
   {
    "id": 8,
@@ -79,10 +79,9 @@
   {
    "id": 10,
    "nome": "Geronimo's Live Music Club",
-   "fonte": "html_testo",
-   "stato": "ok",
-   "estratti": 1,
-   "rimossi_vecchi": 0
+   "fonte": null,
+   "stato": "sito non raggiungibile (rete non raggiungibile)",
+   "estratti": 0
   },
   {
    "id": 11,
@@ -143,7 +142,7 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 20,
-   "rimossi_vecchi": 17
+   "rimossi_vecchi": 20
   },
   {
    "id": 19,

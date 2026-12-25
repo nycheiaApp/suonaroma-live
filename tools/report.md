@@ -1,9 +1,9 @@
 # Rapporto aggiornamento eventi SuonaRoma
 
-- Eseguito il: **2026-12-24T20:26:01+01:00** (ora italiana)
-- Locali aggiornati: **16 / 24**
+- Eseguito il: **2026-12-25T19:39:32+01:00** (ora italiana)
+- Locali aggiornati: **15 / 24**
 - Eventi totali in archivio: **134** (solo da oggi in poi)
-- Eventi passati eliminati: **8**
+- Eventi passati eliminati: **1**
 - Doppioni fusi: **0**
 
 | Locale | Fonte / stato | Eventi |
@@ -17,7 +17,7 @@
 | Vinile | html_vinile | 4 |
 | Stazione Birra | fonte non disponibile (ical: 0 eventi; wp_json: saltato (non WordPress); jsonld: 0 eventi; html_testo: 0 eventi) | 0 |
 | CrossRoads Live Club | ical | 12 |
-| Geronimo's Live Music Club | html_testo | 1 |
+| Geronimo's Live Music Club | sito non raggiungibile (rete non raggiungibile) | 0 |
 | Palazzo dello Sport (PalaEur) | html_romatoday | 1 |
 | Alcazar Live | html_zero | 3 |
 | Atlantico Live | html_zero | 2 |
