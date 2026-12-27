@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-12-26T17:37:27+01:00",
+ "eseguito_il": "2026-12-27T14:50:10+01:00",
  "giorni_avanzo": 365,
  "locali_aggiornati": 16,
  "locali_totali": 24,
- "eventi_totali": 129,
- "eventi_passati_eliminati": 7,
+ "eventi_totali": 124,
+ "eventi_passati_eliminati": 11,
  "doppioni_fusi": 0,
  "dettaglio": [
   {
@@ -12,8 +12,8 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 8,
-   "rimossi_vecchi": 8
+   "estratti": 9,
+   "rimossi_vecchi": 7
   },
   {
    "id": 2,
@@ -21,15 +21,15 @@
    "fonte": "html_apm",
    "stato": "ok",
    "estratti": 24,
-   "rimossi_vecchi": 22
+   "rimossi_vecchi": 19
   },
   {
    "id": 3,
    "nome": "Casa del Jazz",
    "fonte": "html_cdj",
    "stato": "ok",
-   "estratti": 25,
-   "rimossi_vecchi": 25
+   "estratti": 24,
+   "rimossi_vecchi": 24
   },
   {
    "id": 4,
@@ -58,8 +58,8 @@
    "nome": "Vinile",
    "fonte": "html_vinile",
    "stato": "ok",
-   "estratti": 3,
-   "rimossi_vecchi": 3
+   "estratti": 2,
+   "rimossi_vecchi": 2
   },
   {
    "id": 8,
@@ -97,7 +97,7 @@
    "nome": "Alcazar Live",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 2,
+   "estratti": 1,
    "rimossi_vecchi": 2
   },
   {
@@ -142,8 +142,8 @@
    "nome": "Fanfulla 5/a",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 18,
-   "rimossi_vecchi": 18
+   "estratti": 17,
+   "rimossi_vecchi": 17
   },
   {
    "id": 19,
@@ -173,8 +173,8 @@
    "nome": "Orion Club",
    "fonte": "html_testo",
    "stato": "ok",
-   "estratti": 6,
-   "rimossi_vecchi": 6
+   "estratti": 5,
+   "rimossi_vecchi": 5
   },
   {
    "id": 23,
@@ -188,8 +188,8 @@
    "nome": "Trenta Formiche",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 6,
-   "rimossi_vecchi": 6
+   "estratti": 5,
+   "rimossi_vecchi": 5
   }
  ]
 }
