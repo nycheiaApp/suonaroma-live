@@ -1,10 +1,10 @@
 {
- "eseguito_il": "2026-12-27T14:50:10+01:00",
+ "eseguito_il": "2026-12-28T22:25:20+01:00",
  "giorni_avanzo": 365,
  "locali_aggiornati": 16,
  "locali_totali": 24,
- "eventi_totali": 124,
- "eventi_passati_eliminati": 11,
+ "eventi_totali": 125,
+ "eventi_passati_eliminati": 10,
  "doppioni_fusi": 0,
  "dettaglio": [
   {
@@ -12,8 +12,8 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 9,
-   "rimossi_vecchi": 7
+   "estratti": 8,
+   "rimossi_vecchi": 8
   },
   {
    "id": 2,
@@ -28,8 +28,8 @@
    "nome": "Casa del Jazz",
    "fonte": "html_cdj",
    "stato": "ok",
-   "estratti": 24,
-   "rimossi_vecchi": 24
+   "estratti": 23,
+   "rimossi_vecchi": 23
   },
   {
    "id": 4,
@@ -58,8 +58,8 @@
    "nome": "Vinile",
    "fonte": "html_vinile",
    "stato": "ok",
-   "estratti": 2,
-   "rimossi_vecchi": 2
+   "estratti": 1,
+   "rimossi_vecchi": 1
   },
   {
    "id": 8,
@@ -98,7 +98,7 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 1,
-   "rimossi_vecchi": 2
+   "rimossi_vecchi": 1
   },
   {
    "id": 13,
@@ -142,8 +142,8 @@
    "nome": "Fanfulla 5/a",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 17,
-   "rimossi_vecchi": 17
+   "estratti": 22,
+   "rimossi_vecchi": 16
   },
   {
    "id": 19,
@@ -188,8 +188,8 @@
    "nome": "Trenta Formiche",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 5,
-   "rimossi_vecchi": 5
+   "estratti": 4,
+   "rimossi_vecchi": 4
   }
  ]
 }
