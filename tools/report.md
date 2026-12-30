@@ -1,16 +1,16 @@
 # Rapporto aggiornamento eventi SuonaRoma
 
-- Eseguito il: **2026-12-29T21:18:27+01:00** (ora italiana)
+- Eseguito il: **2026-12-30T17:27:22+01:00** (ora italiana)
 - Locali aggiornati: **16 / 24**
-- Eventi totali in archivio: **137** (solo da oggi in poi)
-- Eventi passati eliminati: **7**
+- Eventi totali in archivio: **136** (solo da oggi in poi)
+- Eventi passati eliminati: **9**
 - Doppioni fusi: **0**
 
 | Locale | Fonte / stato | Eventi |
 |---|---|---|
-| Alexanderplatz Jazz Club | html_wix | 10 |
+| Alexanderplatz Jazz Club | html_wix | 9 |
 | Auditorium Parco della Musica | html_apm | 24 |
-| Casa del Jazz | html_cdj | 31 |
+| Casa del Jazz | html_cdj | 29 |
 | Big Mama Blues Club | disattivato: bigmama.it non è più il sito del locale (oggi mostra un sito di formazione sanitaria EUPATI, verificato il 4/11/2026); il locale pubblica la programmazione solo su Facebook (@bigmamaroma), non leggibile senza login | 0 |
 | Fonclea | fonte non disponibile (ical: 0 eventi; wp_json: saltato (non WordPress); jsonld: 0 eventi; html_testo: 0 eventi) | 0 |
 | Largo Venue | html_zero | 7 |
@@ -19,7 +19,7 @@
 | CrossRoads Live Club | ical | 12 |
 | Geronimo's Live Music Club | html_testo | 1 |
 | Palazzo dello Sport (PalaEur) | html_romatoday | 1 |
-| Alcazar Live | html_zero | 1 |
+| Alcazar Live | html_zero | 3 |
 | Atlantico Live | html_zero | 2 |
 | Argot | disattivato: nessun sito ufficiale: il locale è presente solo su Instagram (@argot.speakeasy); nessuna fonte alternativa leggibile (non è su zero.eu) | 0 |
 | Blackmarket Hall | fonte non disponibile (ical: 0 eventi; wp_json: 0 eventi; jsonld: 0 eventi; html_testo: 0 eventi) | 0 |
