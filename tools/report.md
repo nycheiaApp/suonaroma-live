@@ -1,16 +1,16 @@
 # Rapporto aggiornamento eventi SuonaRoma
 
-- Eseguito il: **2026-12-30T17:27:22+01:00** (ora italiana)
+- Eseguito il: **2026-12-31T19:01:42+01:00** (ora italiana)
 - Locali aggiornati: **16 / 24**
-- Eventi totali in archivio: **136** (solo da oggi in poi)
-- Eventi passati eliminati: **9**
+- Eventi totali in archivio: **137** (solo da oggi in poi)
+- Eventi passati eliminati: **7**
 - Doppioni fusi: **0**
 
 | Locale | Fonte / stato | Eventi |
 |---|---|---|
-| Alexanderplatz Jazz Club | html_wix | 9 |
+| Alexanderplatz Jazz Club | html_wix | 8 |
 | Auditorium Parco della Musica | html_apm | 24 |
-| Casa del Jazz | html_cdj | 29 |
+| Casa del Jazz | html_cdj | 30 |
 | Big Mama Blues Club | disattivato: bigmama.it non è più il sito del locale (oggi mostra un sito di formazione sanitaria EUPATI, verificato il 4/11/2026); il locale pubblica la programmazione solo su Facebook (@bigmamaroma), non leggibile senza login | 0 |
 | Fonclea | fonte non disponibile (ical: 0 eventi; wp_json: saltato (non WordPress); jsonld: 0 eventi; html_testo: 0 eventi) | 0 |
 | Largo Venue | html_zero | 7 |
@@ -25,10 +25,10 @@
 | Blackmarket Hall | fonte non disponibile (ical: 0 eventi; wp_json: 0 eventi; jsonld: 0 eventi; html_testo: 0 eventi) | 0 |
 | Lian Club | sito non raggiungibile (HTTP 500 (errore interno del server)) | 0 |
 | Monk Club | html_zero | 11 |
-| Fanfulla 5/a | html_zero | 21 |
+| Fanfulla 5/a | html_zero | 23 |
 | Al Muretto | fonte non disponibile (html_zero: 0 eventi) | 0 |
 | Traffic Live | html_zero | 3 |
 | Wishlist Club | html_zero | 2 |
 | Orion Club | html_testo | 5 |
 | L'Asino che Vola | fonte non disponibile (ical: 0 eventi; wp_json: 0 eventi; jsonld: 0 eventi; html_testo: 0 eventi; html_zero: 0 eventi) | 0 |
-| Trenta Formiche | html_zero | 5 |
+| Trenta Formiche | html_zero | 4 |
