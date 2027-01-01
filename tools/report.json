@@ -1,9 +1,9 @@
 {
- "eseguito_il": "2026-12-31T19:01:42+01:00",
+ "eseguito_il": "2027-01-01T15:39:54+01:00",
  "giorni_avanzo": 365,
- "locali_aggiornati": 16,
+ "locali_aggiornati": 15,
  "locali_totali": 24,
- "eventi_totali": 137,
+ "eventi_totali": 130,
  "eventi_passati_eliminati": 7,
  "doppioni_fusi": 0,
  "dettaglio": [
@@ -12,16 +12,16 @@
    "nome": "Alexanderplatz Jazz Club",
    "fonte": "html_wix",
    "stato": "ok",
-   "estratti": 8,
-   "rimossi_vecchi": 8
+   "estratti": 7,
+   "rimossi_vecchi": 7
   },
   {
    "id": 2,
    "nome": "Auditorium Parco della Musica",
    "fonte": "html_apm",
    "stato": "ok",
-   "estratti": 24,
-   "rimossi_vecchi": 21
+   "estratti": 23,
+   "rimossi_vecchi": 22
   },
   {
    "id": 3,
@@ -29,7 +29,7 @@
    "fonte": "html_cdj",
    "stato": "ok",
    "estratti": 30,
-   "rimossi_vecchi": 29
+   "rimossi_vecchi": 30
   },
   {
    "id": 4,
@@ -56,10 +56,9 @@
   {
    "id": 7,
    "nome": "Vinile",
-   "fonte": "html_vinile",
-   "stato": "ok",
-   "estratti": 1,
-   "rimossi_vecchi": 1
+   "fonte": null,
+   "stato": "fonte non disponibile (html_vinile: 0 eventi; html_testo: 0 eventi)",
+   "estratti": 0
   },
   {
    "id": 8,
@@ -73,8 +72,8 @@
    "nome": "CrossRoads Live Club",
    "fonte": "ical",
    "stato": "ok",
-   "estratti": 12,
-   "rimossi_vecchi": 12
+   "estratti": 11,
+   "rimossi_vecchi": 11
   },
   {
    "id": 10,
@@ -97,7 +96,7 @@
    "nome": "Alcazar Live",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 3,
+   "estratti": 2,
    "rimossi_vecchi": 3
   },
   {
@@ -134,7 +133,7 @@
    "nome": "Monk Club",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 11,
+   "estratti": 10,
    "rimossi_vecchi": 11
   },
   {
@@ -143,7 +142,7 @@
    "fonte": "html_zero",
    "stato": "ok",
    "estratti": 23,
-   "rimossi_vecchi": 20
+   "rimossi_vecchi": 23
   },
   {
    "id": 19,
@@ -157,8 +156,8 @@
    "nome": "Traffic Live",
    "fonte": "html_zero",
    "stato": "ok",
-   "estratti": 3,
-   "rimossi_vecchi": 3
+   "estratti": 2,
+   "rimossi_vecchi": 2
   },
   {
    "id": 21,
